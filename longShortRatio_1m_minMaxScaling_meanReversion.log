@@ -1,0 +1,4 @@
+INFO cybotrade.runtime 2025-08-30 18:16:09,524 runtime.rs:649 Connecting to runtime with mode LiveTestnet...
+INFO bq_core.domain.exchanges.common 2025-08-30 18:16:09,559 common.rs:172 REQUEST: [get_symbol_info] on bybit-linear_v5, with body: , uri: /v5/market/instruments-info, request_id: 2b15003e-2df5-4af8-bb66-3762bc0e94f4 at 1756548969565309300
+ERROR cybotrade.utils 2025-08-30 18:16:19,583 mod.rs:19 Failed creating an exchange rest client: Type: Timeout Message: Request timed out in 10s Code None
+ERROR cybotrade.utils 2025-08-30 18:16:19,597 mod.rs:19 Exception: Failed to create a runtime: Failed creating an exchange rest client: Type: Timeout Message: Request timed out in 10s Code None

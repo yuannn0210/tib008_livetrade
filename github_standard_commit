@@ -1,0 +1,17 @@
+Types (Common Categories)
+
+feat: a new feature
+
+fix: a bug fix
+
+docs: documentation only changes
+
+style: code style/formatting (no logic changes)
+
+refactor: code changes that improve structure but don’t add features or fix bugs
+
+perf: performance improvements
+
+test: add or fix tests
+
+chore: changes to build process, tools, configs
