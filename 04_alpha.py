@@ -143,6 +143,9 @@ class Strategy(BaseStrategy):
                 is_hedge_mode = False,
                 time_in_force = None,
             )   
+            
+            logging.info(f"\n\nLong order closed\n\n")
+
             if order:
                 message = (f'Exchange: {self.exchange}\n'
                 f'Symbol: {self.symbol.base}/{self.symbol.quote}\n'
@@ -165,6 +168,9 @@ class Strategy(BaseStrategy):
                 is_hedge_mode = False,
                 time_in_force = None,
             )   
+            
+            logging.info(f"\n\nShort order closed\n\n")
+            
             if order:
                 message = (f'Exchange: {self.exchange}\n'
                 f'Symbol: {self.symbol.base}/{self.symbol.quote}\n'

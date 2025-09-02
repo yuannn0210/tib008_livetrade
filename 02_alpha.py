@@ -92,7 +92,7 @@ class Strategy(BaseStrategy):
                 stop_loss = None
             )
             
-            logging.info(f"Long order placed: {order}")
+            logging.info(f"\n\nLong order placed: {order}\n\n")
             
             if order:
                 message = (f'Exchange: {self.exchange}\n'
@@ -104,7 +104,7 @@ class Strategy(BaseStrategy):
                 logging.info(message)
                 send_telegram_message(message, TG_BOT_CHAT_ID, TG_BOT_TOKEN)
         except Exception as e:
-            logging.error(f"Error opening long position: {e}")
+            logging.error(f"\n\nError opening long position: {e}\n\n")
      
     # Self defined functions to close long position
     async def try_close_long_position(self, strategy, current_position, TG_BOT_CHAT_ID, TG_BOT_TOKEN):
@@ -117,6 +117,9 @@ class Strategy(BaseStrategy):
                 is_hedge_mode = False,
                 time_in_force = None,
             )   
+            
+            logging.info(f"\n\nLong order closed\n\n")
+            
             if order:
                 message = (f'Exchange: {self.exchange}\n'
                 f'Symbol: {self.symbol.base}/{self.symbol.quote}\n'
@@ -126,7 +129,7 @@ class Strategy(BaseStrategy):
                 send_telegram_message(message, TG_BOT_CHAT_ID, TG_BOT_TOKEN)
         
         except Exception as e:
-            logging.error(f"Error closing long position: {e}")
+            logging.error(f"\n\nError closing long position: {e}\n\n")
 
 config = RuntimeConfig(
     mode=RuntimeMode.LiveTestnet,
